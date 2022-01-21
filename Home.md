@@ -1,4 +1,4 @@
-The following images display screenshots taken from a game session within this application, there a more screens/activiites within this application but for simplicity, only the basic screens are being shown to illustrate a quiz session.
+The following images display screenshots taken from a game session within this application, there a more screens/activiites within this application but for simplicity, only the basic screens are being shown to illustrate a quiz session for the student.
 
 This application also provides additional functionalities for admin accounts to add new questions and answers; with each entry saved to an SQLite database after valdiaton is approved. However, the purpose of this wiki is to illustrate the experience pupils will encounter throughout a game session.
 
