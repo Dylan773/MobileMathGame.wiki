@@ -1,4 +1,4 @@
-The following images display screenshots taken from a game session within this application.
+The following images display screenshots taken from a game session within this application, there a more screens/activiites within this application but for simplicity, only the basic screens are being shown to illustrate a quiz session game.
 
 This application also provides additional functionalities for admin accounts to add new questions and answers; with each entry saved to an SQLite database after valdiaton is approved. However, the purpose of this wiki is to illustrate the experience pupils will encounter throughout a game session.
 
@@ -9,6 +9,8 @@ A simple activity, allowing the user to select their desired path.
 
 ### Question Activity
 Screenshot taken from a displayed question within the GameQuiz activity, providing the user with a question and five possible answers. In-game validation prevents the user from accidentally or intentionally exploiting the game; the user cannot progress unless one of the five RadioButtons have been selected.
+
+Upon start of each quiz session, 14 randomily chosen questions (2 per topic) are obtained via the SQLite database, with over 50 stored questions and 240+ possible answers.
 
 ![](https://github.com/Dylan773/MobileMathGame/blob/main/wiki/images/question.jpg)
 
